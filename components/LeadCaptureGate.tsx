@@ -107,7 +107,7 @@ export default function LeadCaptureGate({
               <input
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g. Priya Sharma"
+                placeholder="e.g. Maahi Srivastava"
                 className="w-full rounded-xl border border-ink-100 bg-cream-50 px-4 py-3 text-sm outline-none focus:border-clay-300"
               />
             </div>
