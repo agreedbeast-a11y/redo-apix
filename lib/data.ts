@@ -30,6 +30,55 @@ export const categories = [
 ];
 
 export const businesses: Business[] = [
+    {
+    id: "9",
+    slug: "investors-hub-modi-nagar",
+    name: "Investors Hub",
+    category: "Real Estate Consultant",
+    city: "Modi Nagar",
+    area: "Delhi",
+    shortDescription: "The Smart Real Estate Solution",
+    about: "At Investors Hub, we understand that finding your dream home or investing in the right property can be a daunting task. That’s why we’re committed to making your journey seamless and stress-free.",
+    coverImage: "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2615.jpeg",
+    gallery: ["https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2610.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2611.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2612.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2613.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2614.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2616.jpeg"],
+    services: [
+      { id: "x1", name: "Residential Properties for Sale" },
+      { id: "x2", name: "Property Buying Assistance" },
+      { id: "x3", name: "Property Investment Consultation" },
+    ],
+    products: [
+      { id: "x1", name: "Radha Kunj Township (Vrindavan)", price: "₹14,000 per gaj (Plots)" },
+      { id: "x2", name: "Aspire City (Hapur, Nizampur)", price: "₹72,000 per gaj (Plots)" },
+      { id: "x3", name: "Omaxe BeTogether Centre Point (Ghaziabad)", price: "₹30,000 per sq. ft. (Shops & Studio Apartments)" },
+      { id: "x4", name: "The Hive Mall (Nizampur, Hapur)", price: "₹15,900 per sq. ft. (Shops)" },
+      { id: "x5", name: "CKS Atom Industrial Park (Issapur, Bhojpur)", price: "₹20,000 per gaj (Industrial Plots)" },
+      { id: "x6", name: "Omaxe Courtyard (Vrindavan)", price: "₹70,000 per sq. ft. (Shops & Studio Apartments)" },
+    ],
+    offers: [
+      { id: "x1", title: "Discounts and Offers Available", description: "" },
+    ],
+    phone: "9639014916",
+    whatsapp: "9639014916",
+    email: "investorshubmodinagar@gmail.com",
+    instagram: "https://www.instagram.com/investorshub_modinagar?igsh=emZsYWo5d2ViOThl",
+    facebook: "https://www.facebook.com/profile.php?id=61591644137830",
+    address: "Office No. 11, First Floor, Dr. K. N. Modi Complex, Modinagar – 201204",
+    workingHours: [
+      { day: "Sunday to Saturday", hours: "10:30 AM – 6:30 PM" },
+    ],
+    reviews: [
+      { id: "x1", name: "Aditya Nair", rating: 5, comment: "Great service and smooth experience.", date: "Recently" },
+      { id: "x2", name: "Vivaan Joshi", rating: 4.5, comment: "Very professional team.", date: "Recently" },
+      { id: "x3", name: "Siddharth Rao", rating: 5, comment: "Quick responses and helpful guidance.", date: "Recently" },
+      { id: "x4", name: "Yash Agarwal", rating: 5, comment: "Made the process simple and hassle-free.", date: "Recently" },
+      { id: "x5", name: "Dev Malhotra", rating: 4.5, comment: "Highly satisfied with the overall experience.", date: "Recently" },
+      { id: "x6", name: "Nikhil Bansal", rating: 4, comment: "Friendly staff and excellent support.", date: "Recently" },
+    ],
+    rating: 4.6,
+    reviewCount: 341,
+    verified: true,
+    featured: true,
+  },
   {
     id: "1",
     slug: "the-clay-oven-pune",
