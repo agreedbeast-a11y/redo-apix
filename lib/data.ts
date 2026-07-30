@@ -39,20 +39,20 @@ export const businesses: Business[] = [
     area: "Delhi",
     shortDescription: "The Smart Real Estate Solution",
     about: "At Investors Hub, we understand that finding your dream home or investing in the right property can be a daunting task. That’s why we’re committed to making your journey seamless and stress-free.",
-    coverImage: "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2615.jpeg",
-    gallery: ["https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2610.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2611.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2612.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2613.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2614.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2616.jpeg"],
+    coverImage: "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2629.jpeg",
+    gallery: ["https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2630.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2633.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2610.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2611.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2612.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2613.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2614.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2616.jpeg"],
     services: [
       { id: "x1", name: "Residential Properties for Sale" },
       { id: "x2", name: "Property Buying Assistance" },
       { id: "x3", name: "Property Investment Consultation" },
     ],
     products: [
-      { id: "x1", name: "Radha Kunj Township (Vrindavan)", price: "₹14,000 per gaj (Plots)" },
-      { id: "x2", name: "Aspire City (Hapur, Nizampur)", price: "₹72,000 per gaj (Plots)" },
-      { id: "x3", name: "Omaxe BeTogether Centre Point (Ghaziabad)", price: "₹30,000 per sq. ft. (Shops & Studio Apartments)" },
-      { id: "x4", name: "The Hive Mall (Nizampur, Hapur)", price: "₹15,900 per sq. ft. (Shops)" },
-      { id: "x5", name: "CKS Atom Industrial Park (Issapur, Bhojpur)", price: "₹20,000 per gaj (Industrial Plots)" },
-      { id: "x6", name: "Omaxe Courtyard (Vrindavan)", price: "₹70,000 per sq. ft. (Shops & Studio Apartments)" },
+      { id: "x1", name: "Radha Kunj Township (Vrindavan)", price: "₹14,000 per sq yard." },
+      { id: "x2", name: "Aspire City (Hapur, Nizampur)", price: "₹72,000 - ₹85000 per sq yard." },
+      { id: "x3", name: "Omaxe BeTogether Centre Point (Ghaziabad)", price: "₹30,000  ₹50000 per sq. ft." },
+      { id: "x4", name: "The Hive Mall (Nizampur, Hapur)", price: "₹15,900 - ₹21900 per sq. ft." },
+      { id: "x5", name: "CKS Atom UPSIDA", price: "₹18000 - ₹25000 per sq yard" },
+
     ],
     offers: [
       { id: "x1", title: "Discounts and Offers Available", description: "" },
