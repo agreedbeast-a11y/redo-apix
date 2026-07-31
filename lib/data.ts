@@ -39,8 +39,8 @@ export const businesses: Business[] = [
     area: "Delhi",
     shortDescription: "The Smart Real Estate Solution",
     about: "At Investors Hub, we understand that finding your dream home or investing in the right property can be a daunting task. That’s why we’re committed to making your journey seamless and stress-free.",
-    coverImage: "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2629.jpeg",
-    gallery: ["https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2630.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2633.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2610.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2611.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2612.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2613.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2614.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2616.jpeg"],
+    coverImage: "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2629.png",
+    gallery: ["https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2630.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2633.png", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2610.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2611.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2612.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2613.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2614.jpeg", "https://raw.githubusercontent.com/agreedbeast-a11y/images/main/IMG_2616.jpeg"],
     services: [
       { id: "x1", name: "Residential Properties for Sale" },
       { id: "x2", name: "Property Buying Assistance" },
